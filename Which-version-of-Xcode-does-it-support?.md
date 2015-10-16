@@ -8,9 +8,7 @@ Currently it only supports Xcode 7.0.1 (7A1001) because that's what I use now, b
 
 2. Run the following command in **Terminal**, this command will output a UUID for your current Xcode.
 
-   ```bash
-   defaults read /Applications/Xcode.app/Contents/Info DVTPlugInCompatibilityUUID
-   ```
+   `defaults read /Applications/Xcode.app/Contents/Info DVTPlugInCompatibilityUUID`
 
 3. Open the **Info.plist** and navigate to the **DVTPlugInCompatibilityUUIDs** key to add the value to the array.
 
